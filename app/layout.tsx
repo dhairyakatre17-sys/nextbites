@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NextBites | Good food, good mood",
-  description: "A little inspiration for your table. Find fresh recipes for every day.",
+  title: "NextBites | Everyday Recipe Collection",
+  description: "Browse and search easy everyday recipes on NextBites, with ingredients and step-by-step cooking instructions.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -12,28 +13,28 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="site-header">
           <div className="nav-inner page-shell">
-            <a className="brand" href="/" aria-label="NextBites home">
+            <Link className="brand" href="/" aria-label="NextBites home">
               <span className="brand-mark" aria-hidden="true">n</span>
               <span>next<span className="brand-bites">bites</span></span>
               <span className="brand-period">.</span>
-            </a>
+            </Link>
             <nav className="primary-nav" aria-label="Main navigation">
-              <a className="nav-link nav-link-active" href="#recipes">Recipes</a>
-              <a className="nav-link" href="#about">Our table</a>
+              <Link className="nav-link nav-link-active" href="/#recipes">Recipes</Link>
+              <Link className="nav-link" href="/#about">Our table</Link>
             </nav>
-            <a className="nav-cta" href="#recipes">
+            <Link className="nav-cta" href="/#recipes">
               Let&apos;s cook <span aria-hidden="true">↗</span>
-            </a>
+            </Link>
           </div>
         </header>
         {children}
         <footer className="site-footer">
           <div className="page-shell footer-inner">
-            <a className="brand footer-brand" href="/" aria-label="NextBites home">
+            <Link className="brand footer-brand" href="/" aria-label="NextBites home">
               <span className="brand-mark" aria-hidden="true">n</span>
               <span>next<span className="brand-bites">bites</span></span>
               <span className="brand-period">.</span>
-            </a>
+            </Link>
             <span>Good food, good mood. © 2026 NextBites</span>
           </div>
         </footer>
