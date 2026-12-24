@@ -15,7 +15,7 @@ Run `npm run build` to generate the static site in `out/`. Each recipe is
 pre-rendered using `generateStaticParams`.
 
 The GitHub Pages workflow builds and publishes the site when changes are pushed
-to `main` or `polish-and-deploy`. In the repository's Pages settings, select
+to `main`. In the repository's Pages settings, select
 GitHub Actions as the publishing source. The workflow sets the repository base
 path automatically.
 
