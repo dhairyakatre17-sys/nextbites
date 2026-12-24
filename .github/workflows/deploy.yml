@@ -2,7 +2,7 @@ name: Deploy NextBites to GitHub Pages
 
 on:
   push:
-    branches: [main, polish-and-deploy]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
